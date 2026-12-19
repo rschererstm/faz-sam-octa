@@ -1,0 +1,5 @@
+numpy
+opencv-python
+scipy
+torch
+ultralytics>=8.3.107
